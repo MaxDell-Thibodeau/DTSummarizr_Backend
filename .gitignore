@@ -1,0 +1,41 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build files
+dist/
+build/
+coverage/
+
+# Editor / OS files
+.idea/
+.DS_Store
+
+# Python cache / virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local generated data
+data/transcription.txt
+data/summary.txt
+
+# Uploaded/generated media files
+uploads/
+*.mp3
+*.wav
+*.mp4

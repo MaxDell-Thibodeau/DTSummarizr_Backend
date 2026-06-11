@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "typeRoots": ["./node_modules/@types", "./langchain.d.ts"],
+        "module": "esnext",
+        "target": "es2020",
+        "moduleResolution": "node",
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true
+    }
+}
